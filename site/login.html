@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acesse sua Área do Aluno na G.T - Cursos, gerencie suas matrículas, favoritos e certificados.">
+    <link rel="shortcut icon" type="image/x-icon" href="img/escola.png" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Login e Área do Aluno | G.T - Cursos</title>
+</head>
+
+<body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="topbar" id="topbar">
+            <div class="conteudo">
+                <a href="index.html" class="logo">
+                    <img src="img/escola.png" alt="" class="logo_icon">
+                    <span>G.T - Cursos</span>
+                </a>
+                <button type="button" class="icon-menu" id="btn-menu" aria-controls="nav" aria-expanded="false"
+                    aria-label="Abrir menu">&#9776;</button>
+
+                <nav class="nav" id="nav" aria-label="Navegação principal">
+                    <ul class="menu">
+                        <li class="menu_item"><a href="index.html" class="menu_link">Início</a></li>
+                        <li class="menu_item"><a href="cursos.html" class="menu_link">Cursos</a></li>
+                        <li class="menu_item"><a href="professores.html" class="menu_link">Professores</a></li>
+                        <li class="menu_item"><a href="contatos.html" class="menu_link">Contatos</a></li>
+                        <li class="menu_item" id="nav-auth-slot">
+                            <a href="login.html" class="menu_link menu_link--login select">Entrar</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <section class="page-hero">
+            <div class="conteudo">
+                <h2 id="auth-hero-titulo">Área do Aluno</h2>
+                <p id="auth-hero-subtitulo">Entre com sua conta ou cadastre-se gratuitamente para acompanhar seus cursos e certificados.</p>
+            </div>
+        </section>
+    </header>
+
+    <main class="main">
+        <div class="conteudo">
+            <!-- Visão para visitante (Login / Cadastro) -->
+            <section class="auth-wrapper reveal" id="secao-auth">
+                <div class="auth-card">
+                    <div class="auth-tabs" role="tablist">
+                        <button type="button" class="auth-tab ativo" id="tab-login" role="tab" aria-selected="true">Entrar</button>
+                        <button type="button" class="auth-tab" id="tab-cadastro" role="tab" aria-selected="false">Criar Conta</button>
+                    </div>
+
+                    <!-- Formulário de Login -->
+                    <form id="form-login" novalidate>
+                        <div class="form-grupo">
+                            <label for="login-email">E-mail</label>
+                            <input type="email" id="login-email" class="input-campo" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+                            <span class="form-erro" id="erro-login-email"></span>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="login-senha">Senha</label>
+                            <div class="password-wrap">
+                                <input type="password" id="login-senha" class="input-campo" placeholder="Digite sua senha" autocomplete="current-password" required>
+                                <button type="button" class="toggle-senha" data-toggle-senha="login-senha" aria-label="Mostrar ou ocultar senha">Ver</button>
+                            </div>
+                            <span class="form-erro" id="erro-login-senha"></span>
+                        </div>
+
+                        <div class="auth-extras">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="login-lembrar" checked>
+                                <span>Manter conectado</span>
+                            </label>
+                            <button type="button" class="link-acao" id="btn-recuperar-senha">Esqueci minha senha</button>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Entrar na plataforma</button>
+
+                        <div class="demo-box">
+                            <p><strong>Conta de demonstração:</strong> aluno@gtcursos.com.br &bull; Senha: <strong>123456</strong></p>
+                            <button type="button" class="link-acao" id="btn-preencher-demo" style="margin-top: 6px;">Preencher dados automaticamente</button>
+                        </div>
+                    </form>
+
+                    <!-- Formulário de Cadastro -->
+                    <form id="form-cadastro" class="hidden" novalidate>
+                        <div class="form-grupo">
+                            <label for="cad-nome">Nome completo</label>
+                            <input type="text" id="cad-nome" class="input-campo" placeholder="Ex.: João Silva" autocomplete="name" required>
+                            <span class="form-erro" id="erro-cad-nome"></span>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="cad-email">E-mail</label>
+                            <input type="email" id="cad-email" class="input-campo" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+                            <span class="form-erro" id="erro-cad-email"></span>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="cad-senha">Senha</label>
+                            <div class="password-wrap">
+                                <input type="password" id="cad-senha" class="input-campo" placeholder="Mínimo de 6 caracteres" autocomplete="new-password" required>
+                                <button type="button" class="toggle-senha" data-toggle-senha="cad-senha" aria-label="Mostrar ou ocultar senha">Ver</button>
+                            </div>
+                            <div class="forca-senha">
+                                <div class="forca-barra">
+                                    <div class="forca-barra-fill" id="forca-barra-fill"></div>
+                                </div>
+                                <span class="forca-texto" id="forca-texto">Digite uma senha para avaliar a segurança</span>
+                            </div>
+                            <span class="form-erro" id="erro-cad-senha"></span>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="cad-confirmar">Confirmar senha</label>
+                            <div class="password-wrap">
+                                <input type="password" id="cad-confirmar" class="input-campo" placeholder="Repita sua senha" autocomplete="new-password" required>
+                                <button type="button" class="toggle-senha" data-toggle-senha="cad-confirmar" aria-label="Mostrar ou ocultar senha">Ver</button>
+                            </div>
+                            <span class="form-erro" id="erro-cad-confirmar"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 8px;">Criar conta gratuita</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Visão para aluno autenticado (Painel do Aluno) -->
+            <section class="hidden" id="secao-dashboard">
+                <div class="dashboard-header reveal">
+                    <div class="dashboard-user">
+                        <div class="dashboard-avatar" id="dash-avatar">AL</div>
+                        <div>
+                            <h2 id="dash-nome" style="font-size: 1.45rem;">Olá, Aluno!</h2>
+                            <p id="dash-email" style="color: var(--text-muted); font-size: 0.92rem;"></p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="cursos.html" class="btn btn-primary btn-sm">Explorar cursos</a>
+                        <button type="button" class="btn btn-outline btn-sm" id="btn-sair">Sair da conta</button>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="painel-card reveal">
+                        <h3>Meus Cursos Matriculados</h3>
+                        <div class="progresso-lista" id="lista-matriculados"></div>
+                    </div>
+
+                    <div class="painel-card reveal">
+                        <h3>Cursos Favoritos</h3>
+                        <div class="progresso-lista" id="lista-favoritos"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modal Recuperar Senha / Certificado -->
+    <div class="modal-overlay" id="modal-auth" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-box">
+            <button type="button" class="modal-fechar" data-fechar-modal aria-label="Fechar janela">&times;</button>
+            <div id="modal-auth-conteudo"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="conteudo">
+            <div class="footer-grid">
+                <div>
+                    <h3>G.T - Cursos</h3>
+                    <p class="footer-desc">Ensino a distância focado em tecnologia, programação, design e infraestrutura com projetos práticos.</p>
+                </div>
+                <div>
+                    <h3>Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cursos.html">Catálogo de Cursos</a></li>
+                        <li><a href="professores.html">Professores</a></li>
+                        <li><a href="contatos.html">Contatos e Suporte</a></li>
+                        <li><a href="login.html">Área do Aluno</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Redes Sociais</h3>
+                    <div class="social">
+                        <a href="https://www.facebook.com/gtcursos" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.instagram.com/gtcursos" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://www.youtube.com/@gtcursos" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://www.tiktok.com/@gtcursos" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer_txt">G.T - Cursos &copy; 2026 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo">&uarr;</button>
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>
