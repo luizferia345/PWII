@@ -23,6 +23,8 @@ Exercícios e projetos de programação web: fundamentos de PHP, um formulário 
 
 ## Site G.T - Cursos
 
+**Acesso online (GitHub Pages):** https://luizferia345.github.io/PWII/
+
 Páginas: início, catálogo de cursos, professores, contatos e login/área do aluno.
 
 - Catálogo com busca, filtros por categoria e nível, ordenação e favoritos
