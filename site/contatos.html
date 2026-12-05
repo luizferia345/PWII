@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a equipe da G.T - Cursos para suporte, dúvidas sobre matrículas ou parcerias.">
+    <link rel="shortcut icon" type="image/x-icon" href="img/escola.png" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Contatos | G.T - Cursos</title>
+</head>
+
+<body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="topbar" id="topbar">
+            <div class="conteudo">
+                <a href="index.html" class="logo">
+                    <img src="img/escola.png" alt="" class="logo_icon">
+                    <span>G.T - Cursos</span>
+                </a>
+                <button type="button" class="icon-menu" id="btn-menu" aria-controls="nav" aria-expanded="false"
+                    aria-label="Abrir menu">&#9776;</button>
+
+                <nav class="nav" id="nav" aria-label="Navegação principal">
+                    <ul class="menu">
+                        <li class="menu_item"><a href="index.html" class="menu_link">Início</a></li>
+                        <li class="menu_item"><a href="cursos.html" class="menu_link">Cursos</a></li>
+                        <li class="menu_item"><a href="professores.html" class="menu_link">Professores</a></li>
+                        <li class="menu_item"><a href="contatos.html" class="menu_link select">Contatos</a></li>
+                        <li class="menu_item" id="nav-auth-slot">
+                            <a href="login.html" class="menu_link menu_link--login">Entrar</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <section class="page-hero">
+            <div class="conteudo">
+                <h2>Fale Conosco</h2>
+                <p>Tem alguma dúvida sobre cursos, certificados ou matrículas? Nossa equipe responde rapidamente.</p>
+            </div>
+        </section>
+    </header>
+
+    <main class="main">
+        <div class="conteudo">
+            <section class="secao">
+                <div class="contato-grid">
+                    <div class="contato-info-stack reveal reveal-left">
+                        <div class="contato-banner-card">
+                            <img src="img/contato.jpg" alt="Atendimento G.T - Cursos">
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-icon">
+                                <img src="img/email.png" alt="E-mail">
+                            </div>
+                            <div>
+                                <h3>E-mail de Atendimento</h3>
+                                <p>contato@gtcursos.com.br</p>
+                            </div>
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-icon" aria-hidden="true">&#9742;</div>
+                            <div>
+                                <h3>WhatsApp e Telefone</h3>
+                                <p>(11) 98765-4321 &bull; Seg. a Sex., 08h às 18h</p>
+                            </div>
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-icon" aria-hidden="true">&#127891;</div>
+                            <div>
+                                <h3>Suporte ao Aluno</h3>
+                                <p>Atendimento online para dúvidas técnicas e emissão de certificados.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-card reveal reveal-right">
+                        <h3>Envie sua mensagem</h3>
+                        <p>Preencha o formulário abaixo e entraremos em contato pelo e-mail informado.</p>
+
+                        <form id="form-contato" novalidate>
+                            <div class="form-row">
+                                <div class="form-grupo">
+                                    <label for="contato-nome">Nome completo</label>
+                                    <input type="text" id="contato-nome" class="input-campo" placeholder="Ex.: Maria Oliveira" required>
+                                    <span class="form-erro" id="erro-nome"></span>
+                                </div>
+
+                                <div class="form-grupo">
+                                    <label for="contato-email">E-mail</label>
+                                    <input type="email" id="contato-email" class="input-campo" placeholder="voce@exemplo.com" required>
+                                    <span class="form-erro" id="erro-email"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-grupo">
+                                    <label for="contato-telefone">Telefone / WhatsApp</label>
+                                    <input type="tel" id="contato-telefone" class="input-campo" placeholder="(11) 99999-9999" maxlength="15">
+                                    <span class="form-erro" id="erro-telefone"></span>
+                                </div>
+
+                                <div class="form-grupo">
+                                    <label for="contato-assunto">Assunto</label>
+                                    <select id="contato-assunto" class="select-campo" required>
+                                        <option value="">Selecione um assunto</option>
+                                        <option value="Dúvida sobre cursos">Dúvida sobre cursos</option>
+                                        <option value="Matrícula e acesso">Matrícula e acesso</option>
+                                        <option value="Certificados">Certificados</option>
+                                        <option value="Quero ser professor">Quero ser professor</option>
+                                        <option value="Outro assunto">Outro assunto</option>
+                                    </select>
+                                    <span class="form-erro" id="erro-assunto"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-grupo">
+                                <label for="contato-mensagem">Mensagem</label>
+                                <textarea id="contato-mensagem" class="textarea-campo" rows="5" maxlength="500"
+                                    placeholder="Conte em detalhes como podemos ajudar você..." required></textarea>
+                                <div class="char-counter"><span id="contador-caracteres">0</span> / 500 caracteres</div>
+                                <span class="form-erro" id="erro-mensagem"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" id="btn-enviar-contato">Enviar mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao reveal">
+                <div class="secao-cabecalho">
+                    <span class="secao-tag">Tire suas dúvidas</span>
+                    <h2 class="section_titulo">Perguntas Frequentes</h2>
+                </div>
+
+                <div class="faq-list" id="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            <span>Os cursos oferecem certificado digital?</span>
+                            <span class="faq-seta">+</span>
+                        </button>
+                        <div class="faq-resposta">
+                            <div class="faq-resposta-inner">
+                                Sim! Todos os cursos concluídos na G.T - Cursos liberam um certificado digital diretamente na sua Área do Aluno assim que você atinge 100% de progresso.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            <span>Preciso ter conhecimento prévio para começar?</span>
+                            <span class="faq-seta">+</span>
+                        </button>
+                        <div class="faq-resposta">
+                            <div class="faq-resposta-inner">
+                                Não! Temos trilhas desde o nível iniciante, explicando passo a passo desde a instalação das ferramentas até a publicação de projetos completos.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            <span>Por quanto tempo tenho acesso aos cursos matriculados?</span>
+                            <span class="faq-seta">+</span>
+                        </button>
+                        <div class="faq-resposta">
+                            <div class="faq-resposta-inner">
+                                O acesso é contínuo pela sua Área do Aluno, permitindo assistir às aulas no horário que preferir e revisar os conteúdos sempre que precisar.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            <span>Como funciona o suporte com os professores?</span>
+                            <span class="faq-seta">+</span>
+                        </button>
+                        <div class="faq-resposta">
+                            <div class="faq-resposta-inner">
+                                Você pode enviar suas dúvidas pelo formulário de contato ou pelos canais de suporte da plataforma, com retorno médio em até 24 horas úteis.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="conteudo">
+            <div class="footer-grid">
+                <div>
+                    <h3>G.T - Cursos</h3>
+                    <p class="footer-desc">Ensino a distância focado em tecnologia, programação, design e infraestrutura com projetos práticos.</p>
+                </div>
+                <div>
+                    <h3>Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cursos.html">Catálogo de Cursos</a></li>
+                        <li><a href="professores.html">Professores</a></li>
+                        <li><a href="contatos.html">Contatos e Suporte</a></li>
+                        <li><a href="login.html">Área do Aluno</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Redes Sociais</h3>
+                    <div class="social">
+                        <a href="https://www.facebook.com/gtcursos" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.instagram.com/gtcursos" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://www.youtube.com/@gtcursos" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://www.tiktok.com/@gtcursos" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer_txt">G.T - Cursos &copy; 2026 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo">&uarr;</button>
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/interacoes.js"></script>
+</body>
+
+</html>
