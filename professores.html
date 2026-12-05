@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a equipe de professores especialistas da G.T - Cursos em Web, Jogos, Mobile e Redes.">
+    <link rel="shortcut icon" type="image/x-icon" href="img/escola.png" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Professores | G.T - Cursos</title>
+</head>
+
+<body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="topbar" id="topbar">
+            <div class="conteudo">
+                <a href="index.html" class="logo">
+                    <img src="img/escola.png" alt="" class="logo_icon">
+                    <span>G.T - Cursos</span>
+                </a>
+                <button type="button" class="icon-menu" id="btn-menu" aria-controls="nav" aria-expanded="false"
+                    aria-label="Abrir menu">&#9776;</button>
+
+                <nav class="nav" id="nav" aria-label="Navegação principal">
+                    <ul class="menu">
+                        <li class="menu_item"><a href="index.html" class="menu_link">Início</a></li>
+                        <li class="menu_item"><a href="cursos.html" class="menu_link">Cursos</a></li>
+                        <li class="menu_item"><a href="professores.html" class="menu_link select">Professores</a></li>
+                        <li class="menu_item"><a href="contatos.html" class="menu_link">Contatos</a></li>
+                        <li class="menu_item" id="nav-auth-slot">
+                            <a href="login.html" class="menu_link menu_link--login">Entrar</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <section class="page-hero">
+            <div class="conteudo">
+                <h2>Nossa Equipe de Professores</h2>
+                <p>Aprenda com profissionais experientes de mercado que transformam teoria em projetos reais.</p>
+            </div>
+        </section>
+    </header>
+
+    <main class="main">
+        <div class="conteudo">
+            <section class="filtros-panel reveal" aria-label="Filtrar professores por área">
+                <div class="filtro-pills" id="filtro-professores">
+                    <button type="button" class="pill-btn ativo" data-area="todos">Todos os professores</button>
+                    <button type="button" class="pill-btn" data-area="web">Desenvolvimento Web</button>
+                    <button type="button" class="pill-btn" data-area="jogos">Jogos Digitais</button>
+                    <button type="button" class="pill-btn" data-area="mobile">Aplicativos Mobile</button>
+                    <button type="button" class="pill-btn" data-area="redes">Redes e Infraestrutura</button>
+                </div>
+            </section>
+
+            <section class="secao">
+                <div class="prof-grid" id="grid-professores">
+                    <article class="prof-card reveal" data-area="web" style="--delay: 0.05s;">
+                        <div class="prof-avatar">GT</div>
+                        <h3>Prof. Gabriel Teixeira</h3>
+                        <span class="prof-cargo">Especialista em PHP e MVC</span>
+                        <p class="prof-bio">Desenvolvedor back-end com mais de 10 anos de experiência em arquitetura MVC, APIs REST e bancos de dados relacionais.</p>
+                        <div class="prof-tags">
+                            <span class="prof-tag">PHP 7/8</span>
+                            <span class="prof-tag">MVC</span>
+                            <span class="prof-tag">MySQL</span>
+                        </div>
+                        <div class="prof-stats">
+                            <div><strong>18</strong>Cursos</div>
+                            <div><strong>4,9 &#9733;</strong>Avaliação</div>
+                            <div><strong>4,2k</strong>Alunos</div>
+                        </div>
+                        <a href="cursos.html?categoria=web" class="btn btn-outline btn-sm">Ver cursos da área</a>
+                    </article>
+
+                    <article class="prof-card reveal" data-area="web" style="--delay: 0.12s;">
+                        <div class="prof-avatar">RM</div>
+                        <h3>Profa. Renata Mendes</h3>
+                        <span class="prof-cargo">Arquiteta .NET e Front-end</span>
+                        <p class="prof-bio">Mestre em Engenharia de Software, apaixonada por interfaces acessíveis, ASP.NET MVC e boas práticas de desenvolvimento web.</p>
+                        <div class="prof-tags">
+                            <span class="prof-tag">ASP.NET MVC</span>
+                            <span class="prof-tag">HTML5 &amp; CSS3</span>
+                            <span class="prof-tag">C#</span>
+                        </div>
+                        <div class="prof-stats">
+                            <div><strong>14</strong>Cursos</div>
+                            <div><strong>4,9 &#9733;</strong>Avaliação</div>
+                            <div><strong>3,6k</strong>Alunos</div>
+                        </div>
+                        <a href="cursos.html?categoria=web" class="btn btn-outline btn-sm">Ver cursos da área</a>
+                    </article>
+
+                    <article class="prof-card reveal" data-area="jogos" style="--delay: 0.19s;">
+                        <div class="prof-avatar">DC</div>
+                        <h3>Prof. Diego Carvalho</h3>
+                        <span class="prof-cargo">Game Developer 2D &amp; 3D</span>
+                        <p class="prof-bio">Criador de jogos independentes e instrutor de Unity e C#. Ensina desde lógica de colisão até publicação multiplataforma.</p>
+                        <div class="prof-tags">
+                            <span class="prof-tag">Unity 3D</span>
+                            <span class="prof-tag">Jogos 2D</span>
+                            <span class="prof-tag">Game Design</span>
+                        </div>
+                        <div class="prof-stats">
+                            <div><strong>11</strong>Cursos</div>
+                            <div><strong>4,8 &#9733;</strong>Avaliação</div>
+                            <div><strong>2,4k</strong>Alunos</div>
+                        </div>
+                        <a href="cursos.html?categoria=jogos" class="btn btn-outline btn-sm">Ver cursos da área</a>
+                    </article>
+
+                    <article class="prof-card reveal" data-area="mobile" style="--delay: 0.08s;">
+                        <div class="prof-avatar">AL</div>
+                        <h3>Profa. Amanda Lima</h3>
+                        <span class="prof-cargo">Engenheira Mobile</span>
+                        <p class="prof-bio">Especialista em desenvolvimento de aplicativos Android e multiplataforma com Android Studio, Kotlin e Xamarin.</p>
+                        <div class="prof-tags">
+                            <span class="prof-tag">Android Studio</span>
+                            <span class="prof-tag">Xamarin</span>
+                            <span class="prof-tag">UX Mobile</span>
+                        </div>
+                        <div class="prof-stats">
+                            <div><strong>10</strong>Cursos</div>
+                            <div><strong>4,9 &#9733;</strong>Avaliação</div>
+                            <div><strong>2,1k</strong>Alunos</div>
+                        </div>
+                        <a href="cursos.html?categoria=mobile" class="btn btn-outline btn-sm">Ver cursos da área</a>
+                    </article>
+
+                    <article class="prof-card reveal" data-area="redes" style="--delay: 0.16s;">
+                        <div class="prof-avatar">HO</div>
+                        <h3>Prof. Henrique Oliveira</h3>
+                        <span class="prof-cargo">Especialista em Infraestrutura</span>
+                        <p class="prof-bio">Administrador de servidores Linux e Windows Server, com foco em segurança de redes, roteamento e virtualização.</p>
+                        <div class="prof-tags">
+                            <span class="prof-tag">Linux Server</span>
+                            <span class="prof-tag">Segurança</span>
+                            <span class="prof-tag">TCP/IP</span>
+                        </div>
+                        <div class="prof-stats">
+                            <div><strong>9</strong>Cursos</div>
+                            <div><strong>4,8 &#9733;</strong>Avaliação</div>
+                            <div><strong>1,9k</strong>Alunos</div>
+                        </div>
+                        <a href="cursos.html?categoria=redes" class="btn btn-outline btn-sm">Ver cursos da área</a>
+                    </article>
+
+                    <article class="prof-card reveal" data-area="web" style="--delay: 0.24s;">
+                        <div class="prof-avatar">BP</div>
+                        <h3>Profa. Beatriz Prado</h3>
+                        <span class="prof-cargo">UI/UX &amp; JavaScript</span>
+                        <p class="prof-bio">Designer de interfaces e desenvolvedora front-end focada em animações fluidas, responsividade e experiência do usuário.</p>
+                        <div class="prof-tags">
+                            <span class="prof-tag">JavaScript</span>
+                            <span class="prof-tag">UI/UX</span>
+                            <span class="prof-tag">CSS Moderno</span>
+                        </div>
+                        <div class="prof-stats">
+                            <div><strong>12</strong>Cursos</div>
+                            <div><strong>5,0 &#9733;</strong>Avaliação</div>
+                            <div><strong>3,1k</strong>Alunos</div>
+                        </div>
+                        <a href="cursos.html?categoria=web" class="btn btn-outline btn-sm">Ver cursos da área</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="secao reveal">
+                <div class="newsletter-box">
+                    <div class="newsletter-info">
+                        <h3>Quer fazer parte do nosso time de professores?</h3>
+                        <p>Compartilhe seu conhecimento com milhares de alunos e construa trilhas incríveis conosco.</p>
+                    </div>
+                    <a href="contatos.html" class="btn btn-dark">Enviar proposta de curso</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="conteudo">
+            <div class="footer-grid">
+                <div>
+                    <h3>G.T - Cursos</h3>
+                    <p class="footer-desc">Ensino a distância focado em tecnologia, programação, design e infraestrutura com projetos práticos.</p>
+                </div>
+                <div>
+                    <h3>Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cursos.html">Catálogo de Cursos</a></li>
+                        <li><a href="professores.html">Professores</a></li>
+                        <li><a href="contatos.html">Contatos e Suporte</a></li>
+                        <li><a href="login.html">Área do Aluno</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Redes Sociais</h3>
+                    <div class="social">
+                        <a href="https://www.facebook.com/gtcursos" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.instagram.com/gtcursos" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://www.youtube.com/@gtcursos" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://www.tiktok.com/@gtcursos" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer_txt">G.T - Cursos &copy; 2026 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo">&uarr;</button>
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/interacoes.js"></script>
+</body>
+
+</html>

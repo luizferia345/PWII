@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="curso de programação web, curso de programador web, programação web, cursos online">
+    <meta name="description" content="Aprenda programação web na G.T - Cursos com professores especialistas e metodologia prática.">
+    <link rel="shortcut icon" type="image/x-icon" href="img/escola.png" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>G.T - Cursos | Escola de Programação Online</title>
+</head>
+
+<body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="topbar" id="topbar">
+            <div class="conteudo">
+                <a href="index.html" class="logo">
+                    <img src="img/escola.png" alt="" class="logo_icon">
+                    <span>G.T - Cursos</span>
+                </a>
+                <button type="button" class="icon-menu" id="btn-menu" aria-controls="nav" aria-expanded="false"
+                    aria-label="Abrir menu">&#9776;</button>
+
+                <nav class="nav" id="nav" aria-label="Navegação principal">
+                    <ul class="menu">
+                        <li class="menu_item"><a href="index.html" class="menu_link select">Início</a></li>
+                        <li class="menu_item"><a href="cursos.html" class="menu_link">Cursos</a></li>
+                        <li class="menu_item"><a href="professores.html" class="menu_link">Professores</a></li>
+                        <li class="menu_item"><a href="contatos.html" class="menu_link">Contatos</a></li>
+                        <li class="menu_item" id="nav-auth-slot">
+                            <a href="login.html" class="menu_link menu_link--login">Entrar</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <div class="banner">
+            <img src="img/banner.jpg" alt="Alunos da G.T - Cursos">
+            <div class="conteudo">
+                <span class="banner_badge">Plataforma 100% online com certificado digital</span>
+                <h2 class="banner_titulo">A Melhor Escola de Cursos</h2>
+                <p class="banner_txt">Estude a distância de forma fácil, prática e no seu ritmo, com projetos reais e suporte dos professores.</p>
+                <div class="banner_acoes">
+                    <a href="cursos.html" class="btn btn-primary">Explorar cursos</a>
+                    <a href="login.html" class="btn btn-outline-light" id="hero-cta-conta">Criar conta gratuita</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="conteudo">
+            <section class="stats-strip" aria-label="Números da escola">
+                <div class="stats-grid">
+                    <div class="stat-card reveal" style="--delay: 0.05s;">
+                        <div class="stat-numero" data-count="64" data-prefix="+">+0</div>
+                        <div class="stat-label">Cursos completos</div>
+                    </div>
+                    <div class="stat-card reveal" style="--delay: 0.12s;">
+                        <div class="stat-numero" data-count="12500" data-prefix="+">+0</div>
+                        <div class="stat-label">Alunos formados</div>
+                    </div>
+                    <div class="stat-card reveal" style="--delay: 0.19s;">
+                        <div class="stat-numero" data-count="98" data-suffix="%">0%</div>
+                        <div class="stat-label">Índice de satisfação</div>
+                    </div>
+                    <div class="stat-card reveal" style="--delay: 0.26s;">
+                        <div class="stat-numero" data-count="100" data-suffix="%">0%</div>
+                        <div class="stat-label">Certificado digital</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao">
+                <div class="secao-cabecalho reveal">
+                    <span class="secao-tag">Destaques da semana</span>
+                    <h2 class="section_titulo">Cursos Mais Procurados</h2>
+                    <p class="section_txt">Comece hoje com trilhas atualizadas, aulas objetivas e acompanhamento prático.</p>
+                </div>
+
+                <div class="info">
+                    <article class="info_coluna reveal" style="--delay: 0.05s;">
+                        <div class="card-media">
+                            <img src="img/php.jpg" alt="Curso de PHP 7" class="info_img" />
+                            <span class="card-badge">Intermediário</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span>Web Design</span>
+                                <span>40 horas</span>
+                            </div>
+                            <h3 class="info_titulo">Curso de PHP 7 em MVC</h3>
+                            <p class="info_txt">Conheça o novo curso de PHP 7 em arquitetura MVC e aprenda tudo sobre essa linguagem para desenvolvimento web moderno!</p>
+                            <div class="card-footer-acoes">
+                                <button type="button" class="btn btn-outline btn-sm" data-preview-curso="php-mvc">Ver detalhes</button>
+                                <a href="cursos.html?categoria=web" class="btn btn-primary btn-sm">Acessar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="info_coluna reveal" style="--delay: 0.15s;">
+                        <div class="card-media">
+                            <img src="img/asp.jpg" alt="Curso de ASP.NET MVC" class="info_img">
+                            <span class="card-badge">Avançado</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span>Web Design</span>
+                                <span>56 horas</span>
+                            </div>
+                            <h3 class="info_titulo">Curso de ASP.NET MVC</h3>
+                            <p class="info_txt">Conheça a formação completa de ASP.NET MVC: temos uma sequência com 14 módulos completos para dominar essa área!</p>
+                            <div class="card-footer-acoes">
+                                <button type="button" class="btn btn-outline btn-sm" data-preview-curso="aspnet-mvc">Ver detalhes</button>
+                                <a href="cursos.html?categoria=web" class="btn btn-primary btn-sm">Acessar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="info_coluna reveal" style="--delay: 0.25s;">
+                        <div class="card-media">
+                            <img src="img/web.jpg" alt="Curso de Programação Web" class="info_img">
+                            <span class="card-badge">Iniciante</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span>Web Design</span>
+                                <span>36 horas</span>
+                            </div>
+                            <h3 class="info_titulo">Programação Web Completa</h3>
+                            <p class="info_txt">Conheça o curso de Programação Web e aprenda tudo sobre HTML5, CSS3, JavaScript, PHP e muito mais na prática!</p>
+                            <div class="card-footer-acoes">
+                                <button type="button" class="btn btn-outline btn-sm" data-preview-curso="prog-web">Ver detalhes</button>
+                                <a href="cursos.html?categoria=web" class="btn btn-primary btn-sm">Acessar</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="secao">
+                <div class="secao-cabecalho reveal">
+                    <span class="secao-tag">Áreas de formação</span>
+                    <h2 class="section_titulo">Categorias de Cursos</h2>
+                    <p class="section_txt">Escolha a área que mais combina com o seu objetivo profissional e filtre o catálogo em um clique.</p>
+                </div>
+
+                <div class="cursos-grid">
+                    <a href="cursos.html?categoria=web" class="cursos_coluna reveal reveal-left">
+                        <div class="cursos_img_wrap">
+                            <img src="img/catweb.jpg" class="cursos_img" alt="Web Design">
+                        </div>
+                        <div class="cursos_descricao">
+                            <h3 class="cursos_titulo">Web Design</h3>
+                            <p class="cursos_txt">
+                                Na categoria de Web Design e Programação Web, você aprende a criar sites responsivos e sistemas web. São mais de 60 cursos nessa área!
+                            </p>
+                            <span class="cursos_link_hint">Explorar categoria &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="cursos.html?categoria=jogos" class="cursos_coluna reveal reveal-right">
+                        <div class="cursos_img_wrap">
+                            <img src="img/catjogos.jpg" class="cursos_img" alt="Programação de Jogos">
+                        </div>
+                        <div class="cursos_descricao">
+                            <h3 class="cursos_titulo">Programação de Jogos</h3>
+                            <p class="cursos_txt">
+                                Na categoria de Programação de Jogos, você aprende a desenvolver jogos 2D e 3D em várias plataformas, da lógica à publicação!
+                            </p>
+                            <span class="cursos_link_hint">Explorar categoria &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="cursos.html?categoria=mobile" class="cursos_coluna reveal reveal-left">
+                        <div class="cursos_img_wrap">
+                            <img src="img/catapp.jpg" class="cursos_img" alt="Aplicativos Mobile">
+                        </div>
+                        <div class="cursos_descricao">
+                            <h3 class="cursos_titulo">Aplicativos Mobile</h3>
+                            <p class="cursos_txt">
+                                Na categoria de Aplicativos Mobile, trabalhamos com Xamarin, Android Studio e boas práticas para a criação de aplicativos modernos!
+                            </p>
+                            <span class="cursos_link_hint">Explorar categoria &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="cursos.html?categoria=redes" class="cursos_coluna reveal reveal-right">
+                        <div class="cursos_img_wrap">
+                            <img src="img/catredes.jpg" class="cursos_img" alt="Redes e Servidores">
+                        </div>
+                        <div class="cursos_descricao">
+                            <h3 class="cursos_titulo">Redes e Servidores</h3>
+                            <p class="cursos_txt">
+                                Na categoria de Redes e Servidores, você aprende a trabalhar com servidores, segurança, infraestrutura e gestão de redes!
+                            </p>
+                            <span class="cursos_link_hint">Explorar categoria &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <section class="secao">
+                <div class="secao-cabecalho reveal">
+                    <span class="secao-tag">Metodologia prática</span>
+                    <h2 class="section_titulo">Como Funciona a G.T - Cursos</h2>
+                    <p class="section_txt">Em três passos simples você inicia sua jornada e acompanha toda a sua evolução.</p>
+                </div>
+
+                <div class="passos-grid">
+                    <article class="passo-card reveal" style="--delay: 0.05s;">
+                        <div class="passo-num">1</div>
+                        <h3>Crie sua conta grátis</h3>
+                        <p>Faça seu cadastro na Área do Aluno em poucos segundos para salvar cursos favoritos e acompanhar matrículas.</p>
+                    </article>
+                    <article class="passo-card reveal" style="--delay: 0.15s;">
+                        <div class="passo-num">2</div>
+                        <h3>Estude no seu ritmo</h3>
+                        <p>Assista às aulas quando quiser, marque módulos concluídos e pratique com exercícios guiados pelos professores.</p>
+                    </article>
+                    <article class="passo-card reveal" style="--delay: 0.25s;">
+                        <div class="passo-num">3</div>
+                        <h3>Receba seu certificado</h3>
+                        <p>Ao completar 100% do curso na plataforma, libere seu certificado digital para enriquecer seu currículo.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="secao">
+                <div class="secao-cabecalho reveal">
+                    <span class="secao-tag">Comunidade</span>
+                    <h2 class="section_titulo">O Que Nossos Alunos Dizem</h2>
+                </div>
+
+                <div class="depoimentos-grid">
+                    <article class="depoimento-card reveal" style="--delay: 0.05s;">
+                        <div>
+                            <div class="depoimento-estrelas" aria-label="Avaliação 5 de 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p class="depoimento-texto">"A didática do curso de PHP 7 em MVC foi incrível. Consegui montar meu primeiro sistema completo e conquistar meu estágio."</p>
+                        </div>
+                        <div class="depoimento-autor">
+                            <div class="autor-avatar">MR</div>
+                            <div>
+                                <strong>Mariana Ribeiro</strong>
+                                <span>Aluna de Programação Web</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento-card reveal" style="--delay: 0.15s;">
+                        <div>
+                            <div class="depoimento-estrelas" aria-label="Avaliação 5 de 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p class="depoimento-texto">"Gostei muito da trilha de Redes e Servidores. Os exemplos práticos me ajudaram diretamente no trabalho do dia a dia."</p>
+                        </div>
+                        <div class="depoimento-autor">
+                            <div class="autor-avatar">LF</div>
+                            <div>
+                                <strong>Lucas Fernandes</strong>
+                                <span>Aluno de Redes e Servidores</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento-card reveal" style="--delay: 0.25s;">
+                        <div>
+                            <div class="depoimento-estrelas" aria-label="Avaliação 5 de 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p class="depoimento-texto">"Plataforma leve, fácil de navegar e professores que realmente respondem às dúvidas. Recomendo demais!"</p>
+                        </div>
+                        <div class="depoimento-autor">
+                            <div class="autor-avatar">CS</div>
+                            <div>
+                                <strong>Camila Souza</strong>
+                                <span>Aluna de Aplicativos Mobile</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="secao reveal">
+                <div class="newsletter-box">
+                    <div class="newsletter-info">
+                        <h3>Receba novidades e cupons de cursos</h3>
+                        <p>Cadastre seu e-mail e fique por dentro dos próximos lançamentos da G.T - Cursos.</p>
+                    </div>
+                    <form class="newsletter-form" id="form-newsletter" novalidate>
+                        <input type="email" id="newsletter-email" placeholder="Digite seu melhor e-mail" aria-label="Seu e-mail" required>
+                        <button type="submit" class="btn btn-dark">Inscrever-se</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="modal-curso" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-box">
+            <button type="button" class="modal-fechar" data-fechar-modal aria-label="Fechar janela">&times;</button>
+            <div id="modal-curso-conteudo"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="conteudo">
+            <div class="footer-grid">
+                <div>
+                    <h3>G.T - Cursos</h3>
+                    <p class="footer-desc">Ensino a distância focado em tecnologia, programação, design e infraestrutura com projetos práticos.</p>
+                </div>
+                <div>
+                    <h3>Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cursos.html">Catálogo de Cursos</a></li>
+                        <li><a href="professores.html">Professores</a></li>
+                        <li><a href="contatos.html">Contatos e Suporte</a></li>
+                        <li><a href="login.html">Área do Aluno</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Redes Sociais</h3>
+                    <div class="social">
+                        <a href="https://www.facebook.com/gtcursos" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.instagram.com/gtcursos" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://www.youtube.com/@gtcursos" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://www.tiktok.com/@gtcursos" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer_txt">G.T - Cursos &copy; 2026 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button type="button" class="btn-topo" id="btn-topo" aria-label="Voltar ao topo">&uarr;</button>
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/interacoes.js"></script>
+</body>
+
+</html>
